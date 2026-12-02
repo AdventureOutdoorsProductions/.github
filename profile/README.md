@@ -7,7 +7,7 @@ Rather than organizing around individual hobbies or technologies, projects are a
 
 ---
 
-## Mission
+## Mission - Why does Adventure Outdoors Productions exist?
 - Imagine things
 - Build things
 - Document things
@@ -27,8 +27,17 @@ Rather than organizing around individual hobbies or technologies, projects are a
 
 ---
 
-## Project Lifecycle
-Ideas → Research → Design → Prototype → Test → Build → Operate → Improve → Document → Preserve Knowledge
+## Project Lifecycle - How does Adventure Outdoors Productions operate?
+Ideas 
+→ Research 
+→ Design 
+→ Prototype 
+→ Test 
+→ Build 
+→ Operate 
+→ Improve 
+→ Document 
+→ Preserve Knowledge
 
 ---
 
