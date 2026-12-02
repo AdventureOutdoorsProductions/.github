@@ -17,7 +17,7 @@ Rather than organizing around individual hobbies or technologies, projects are a
 
 ---
 
-## Core Principles - Adventure Outdoors Productions fundamental beliefs, ethical standards, and operating rules that guide how we make decisions and behave
+## Core Principles - How Adventure Outdoors Productions makes decisions and behaves
 - Systems over silos
 - Documentation over memory
 - Reusable knowledge over one-time solutions
