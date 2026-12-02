@@ -8,12 +8,12 @@ Rather than organizing around individual hobbies or technologies, projects are a
 ---
 
 ## Mission
-Imagine things.
-Build things.
-Document things.
-Improve things.
-Preserve knowledge.
-Share knowledge.
+- Imagine things
+- Build things
+- Document things
+- Improve things
+- Preserve knowledge
+- Share knowledge
 
 ---
 
