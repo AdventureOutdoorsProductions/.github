@@ -25,9 +25,11 @@ Share knowledge.
 - Long-term maintainability
 - Continuous learning and improvement
 
-**Project Lifecycle: **
+---
 
+## Project Lifecycle
 Ideas → Research → Design → Prototype → Test → Build → Operate → Improve → Document → Preserve Knowledge
+
 ---
 
 ## Areas of Interest
