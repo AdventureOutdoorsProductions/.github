@@ -8,6 +8,7 @@ Rather than organizing around individual hobbies or technologies, projects are a
 ---
 
 ## Mission
+Imagine things.
 Build things.
 Document things.
 Improve things.
@@ -24,6 +25,8 @@ Share knowledge.
 - Long-term maintainability
 - Continuous learning and improvement
 
+Project Lifecycle
+Ideas → Research → Design → Prototype → Test → Build → Operate → Improve → Document → Preserve Knowledge
 ---
 
 ## Areas of Interest
