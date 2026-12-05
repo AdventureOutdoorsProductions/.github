@@ -1,0 +1,38 @@
+name: Bug
+description: Something that worked, or should work, does not.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include the exact error text or log lines.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Number each step and say where it happens (VS Code, ESP-IDF terminal, Home Assistant, bench).
+      placeholder: |
+        1. In the ESP-IDF terminal, run ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Versions and hardware
+      description: Firmware tag or commit, tool versions (for example ESP-IDF v6.1.1), board, OS. No COM ports, paths or secrets.
+  - type: input
+    id: checkpoint
+    attributes:
+      label: Failed checkpoint
+      description: If a test plan checkpoint failed, its ID (for example CP4).
