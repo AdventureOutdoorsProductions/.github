@@ -1,0 +1,35 @@
+name: Idea
+description: Capture a new project or feature idea. If approved, it becomes an idea brief.
+title: "[Idea]: "
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What do you want to build or change, in a few sentences?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What problem does it solve, or what does it make possible?
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Rough size
+      description: Sets how much of the lifecycle (Idea > Brief > Design > Build > Verify > Release > Improve) to apply.
+      options:
+        - Small (an afternoon or a weekend)
+        - Medium (a few weeks)
+        - Large (a multi-month system)
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Links and notes
+      description: Sketches, photos, parts, references. Optional.
