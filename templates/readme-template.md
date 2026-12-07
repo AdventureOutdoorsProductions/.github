@@ -1,5 +1,9 @@
 # Project name
 
+<!-- Keep every section, with its heading and in this order, even when empty: write "None yet."
+     or "Not applicable: <reason>." instead of deleting it (engineering-standards
+     documentation.md, rule 1). -->
+
 <!-- One sentence: what this is and what it does. -->
 
 | | |

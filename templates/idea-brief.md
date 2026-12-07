@@ -1,5 +1,9 @@
 # Idea brief: Title
 
+<!-- Keep every section, with its heading and in this order, even when empty: write "None yet."
+     or "Not applicable: <reason>." instead of deleting it (engineering-standards
+     documentation.md, rule 1). -->
+
 <!-- Claude drafts this from Chris's description; Chris approves it before a project
      thread starts. Keep it to one page. Save as docs/idea-brief.md in the project repo. -->
 

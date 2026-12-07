@@ -1,5 +1,9 @@
 # Test plan: Title
 
+<!-- Keep every section, with its heading and in this order, even when empty: write "None yet."
+     or "Not applicable: <reason>." instead of deleting it (engineering-standards
+     documentation.md, rule 1). -->
+
 <!-- Save as docs/test-plan.md in the project repo. Run checkpoints in order and do not
      go past a failed one. A change is done when every checkpoint passes. -->
 
