@@ -20,4 +20,5 @@ Closes #
 - [ ] Versions pinned; any upgrade is called out in the summary
 - [ ] Docs updated (README, Local setup, wiring, BOM) where affected
 - [ ] Decision record added or updated if a decision was made
+- [ ] Discussion record added or updated in `docs/discussions/` (Knowledge Preservation standard)
 - [ ] Commit messages follow Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`)
