@@ -19,6 +19,7 @@ Closes #
 - [ ] No secrets, COM ports, drive letters or user paths committed (Configuration and paths standard)
 - [ ] Versions pinned; any upgrade is called out in the summary
 - [ ] Docs updated (README, Local setup, wiring, BOM) where affected
+- [ ] Printed or posted anywhere? Copies marked `Reprint due` and Chris reminded, or none exist (Printed and Posted Copies standard)
 - [ ] Decision record added or updated if a decision was made
 - [ ] Discussion record added or updated in `docs/discussions/` (Knowledge Preservation standard)
 - [ ] Commit messages follow Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`)
